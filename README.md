@@ -47,7 +47,7 @@
 <!-- ========================================================= -->
 ### About Me
 
-Since 2021 I have been working in IT on Linux administration, infrastructure automation, and high availability: DevOps, SRE, SysAdmin, and Support L2–L3.
+Since 2021 I have been working in IT on Linux administration, infrastructure automation, and high availability: DevOps, SRE, SysAdmin.
 
 I keep platforms up, make recurring failures visible, and help neighboring teams automate routine work.
 
