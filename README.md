@@ -109,7 +109,7 @@ Focus of the job: scaling and support of **PostgreSQL / Postgres Pro** and **Red
 
 ### Eduinfection Bot 
 
-English vocabulary learning bot. Linux + MariaDB + llama-server.
+English vocabulary learning bot.  Linux + Python + MariaDB + llama-server.
 
 <p>
   <a href="https://github.com/quadro-network/EduInfection" target="_blank" rel="noopener noreferrer">
